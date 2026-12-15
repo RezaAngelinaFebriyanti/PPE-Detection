@@ -1,6 +1,6 @@
 # PPE Detection
 Repository ini berisi implementasi dan pengujian model
-YOLOv11s, SSD MobileNet, Faster R-CNN  untuk deteksi Alat Pelindung Diri
+YOLOv11s dan Faster R-CNN  untuk deteksi Alat Pelindung Diri
 (APD) menggunakan CHVG Dataset.
 ## Struktur Repository
 ### YOLOv11
@@ -8,22 +8,11 @@ Berisi notebook untuk:
 - Environment dan konfigurasi YOLOv11
 - Implementasi dan training YOLOv11
 - Pengujian model pada data test
-### SSD-MobileNet
-Berisi notebook untuk:
-- Implementasi dan training SSD MobileNet
-- Evaluasi model
-- Pengujian model menggunakan data tes
 ## Requirements
 YOLO :
 - Ultralytics 8.4.157
 - Python 3.10.12
 - PyTorch 2.14.0+cpu
-
-SSD MobileNet : 
-- Python 3.10.12
-- TensorFlow 2.15.1
-- Protobuf 4.23.4
-- libprotoc 27.3
 
 Faster R-CNN :
 - Python 3.10.6
@@ -48,18 +37,17 @@ Evaluasi performa menggunakan metrik Precision, Recall, dan F1-Score dengan IoU 
 
 | Model | Training | Precision | Recall | F1-Score |
 |---|---|---:|---:|---:|
-| Faster R-CNN | Epoch 10 | 85,52% | 89,27% | 87,35% |
+| Faster R-CNN | Epoch 5 | 81,77% | 91,49% | 86,36% |
+| Faster R-CNN | Epoch 10 | 85,67% | 89,35% | 87,47% |
 | YOLOv11s | Epoch 20 | 84,30% | 79,40% | 81,78% |
 | YOLOv11s | Epoch 30 | 86,20% | 81,10% | 83,57% |
 | YOLOv11s | Epoch 40 | 86,20% | 82,70% | 84,41% |
-| SSD MobileNet | 6.000 Steps | 39,06% | 27,58% | 32,33% |
-| SSD MobileNet | 10.000 Steps | 23,02% | 7,68% | 11,52% |
+
 
 ### Hasil Data Test
 
-| Model | Training | Precision | Recall | F1-Score |
-|---|---|---:|---:|---:|
-| Faster R-CNN | Epoch 10 | 86,15% | 89,22% | 87,66% |
-| YOLOv11s | Epoch 40 | 91,65% | 81,89% | 86,49% |
-| SSD MobileNet | 6.000 Steps | 36,86% | 24,28% | 29,27% |
-| SSD MobileNet | 10.000 Steps | 18,20% | 7,04% | 10,16% |
+| Model | Training | Precision | Recall | F1-Score | mAP50 | mAP50-95 | Size Model | FPS
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Faster R-CNN | Epoch 10 | 86,15% | 89,22% | 87,66% | 88.82% | 52.77% | 315.03 MB | 1.396
+| YOLOv11s | Epoch 40 | 90,64% | 81,97% | 86,09% | 89.2% | 56% | 18.29 MB | 2.724
+
