@@ -1,0 +1,10 @@
+Class,TP,FP,FN
+person,761,0,79
+vest,296,1,26
+yellow,203,2,25
+white,202,4,21
+glass,42,0,26
+blue,98,4,10
+red,60,0,10
+head,90,3,9
+all,1752,14,206
